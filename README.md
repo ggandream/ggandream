@@ -4,9 +4,9 @@ I'm a Systems and Computer Science Engineer, currently pursuing a **Master's deg
 
 ## 🚀 Projects
 
-- 🧮 **[Calculator App](#)** — Functional calculator with three switchable themes using custom CSS properties; arithmetic logic built from scratch and theme preference saved.
-- 📰 **[Blogr Landing Page](#)** — Responsive landing page with dropdowns and a mobile hamburger menu; curved, overlapping sections that hold up across breakpoints.
-- 🛒 **[Product Cart](#)** — Shopping cart with dynamic state: add/remove items, adjust quantities, confirmation modal, UI rendered from JSON data.
+- 🧮 **[Calculator App](https://ggandream.github.io/calculator-app/)** — Functional calculator with three switchable themes using custom CSS properties; arithmetic logic built from scratch and theme preference saved.
+- 📰 **[Blogr Landing Page](https://ggandream.github.io/blogr-landing-page/)** — Responsive landing page with dropdowns and a mobile hamburger menu; curved, overlapping sections that hold up across breakpoints.
+- 🛒 **[Product Cart](https://ggandream.github.io/product-list-with-cart-main/)** — Shopping cart with dynamic state: add/remove items, adjust quantities, confirmation modal, UI rendered from JSON data.
 
 ## 🛠️ Tech
 
