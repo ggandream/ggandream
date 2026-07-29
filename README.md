@@ -14,4 +14,4 @@ I'm a Systems and Computer Science Engineer, currently pursuing a **Master's deg
 
 ## 📫 Contact
 
-[LinkedIn](#)
+[LinkedIn](https://www.linkedin.com/in/garridoandreag/)
